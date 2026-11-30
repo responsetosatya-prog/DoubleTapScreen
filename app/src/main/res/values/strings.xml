@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DoubleTap Screen</string>
+    <string name="admin_description">Allows the app to lock the screen when you double-tap.</string>
+</resources>
